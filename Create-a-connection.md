@@ -37,4 +37,4 @@ You have your Pi-hole server behind a reverse proxy.
 * **Port:** empty
 * **HTTP/HTTPS:** HTTPS
 
-\* Example: https://mydomain.com **/pihole** /admin/index.php
+\* Example: https://<span>mydomain.com<b>/pihole</b>/admin/</span>index.php
