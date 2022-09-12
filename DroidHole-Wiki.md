@@ -1,1 +1,0 @@
-* ### [Create a connection](https://github.com/JGeek00/droid-hole/wiki/Create-a-connection)
