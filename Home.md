@@ -1,3 +1,6 @@
+# DroidHole Wiki
+DroidHole is an application created with Flutter that allows you to manage your Pi-hole® server on an easy way.
+
 ## Requirements to use DroidHole
 This are the minimum required elements to use DroidHole with your Pi-hole® server.
 * **Pi-hole server:** version 5.12 or greater
