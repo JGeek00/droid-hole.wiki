@@ -1,6 +1,6 @@
 # How to create a connection
 
-On this page, there will be explained all the instructions about how to create a connection to the server with different circunstances.
+On this page, there are explained all the instructions about how to create a connection to the server with different circunstances. These are the most common cases. There may be other configurations that aren't covered by this guide.
 
 ## Basic connection
 The simplest case. The Pi-hole server usually is installed on a Raspberry Pi and the web administration panel is on the default port (80).
